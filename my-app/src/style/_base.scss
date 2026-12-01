@@ -19,6 +19,7 @@
   width: 320px;
   height: 100vh;
   transition: 0.5s;
+  box-shadow: 16px 0px 52px 0px #0e18504d;
   &__header {
     display: flex;
     flex-direction: row;
@@ -59,10 +60,29 @@
   }
 }
 
+.menu__list-element__text :visited {
+  color: $text-color__second;
+}
+
 .menu.open {
   transform: translateX(100%);
 }
-@media (min-width: 980px) {
-  .menu {
+@media (min-width: $desktop-width) {
+  body {
+    position: relative;
+    left: 320px;
+    width: calc(100% - 320px);
+    background-color: $ground-color;
   }
+  .menu {
+    left: 0;
+    box-shadow: none;
+  }
+  #close {
+    visibility: hidden;
+  }
+}
+
+rect:hover {
+  fill: #c6315d;
 }
