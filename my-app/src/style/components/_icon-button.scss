@@ -16,13 +16,21 @@
       color: $text-color__second;
       white-space: nowrap;
     }
-    &--section :hover {
-      @include flex-center;
-      background-color: $white-color;
-      height: 40px;
-      border: 3px solid $hover-color;
-      border-radius: 6px;
+    &--section {
+      min-width: 246px;
+      color: $text-color__second;
+      white-space: nowrap;
+      text-decoration: none;
+
+      &.active {
+        @include flex-center;
+        background-color: $white-color;
+        height: 40px;
+        border: 3px solid $hover-color;
+        border-radius: 6px;
+      }
     }
+
     &--section :visited {
       @include flex-center;
       background-color: $white-color;
@@ -39,6 +47,14 @@
 .btn-pink {
   border: none;
   background: none;
+  transition: transform 0.6s;
+  rect:hover {
+    fill: #ff6594;
+  }
+}
+
+.btn-pink:hover {
+  transform: scale(1.2);
 }
 
 .burger-btn {
