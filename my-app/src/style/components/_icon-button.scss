@@ -61,3 +61,27 @@
   border: none;
   background: none;
 }
+
+.btn-more {
+  border: none;
+  background: none;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin: 0 2vw 0;
+  align-items: center;
+  text-align: center;
+  &-img {
+    width: 24px;
+    height: 24px;
+  }
+  &-text {
+    font-size: 16;
+  }
+}
+
+@media (max-width: $tablet-width) {
+  .btn-more {
+    display: none;
+  }
+}
