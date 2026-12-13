@@ -2,6 +2,26 @@ const burgerBtn = document.getElementById("burger");
 const menu = document.getElementById("menu");
 const closeBtn = document.getElementById("close");
 const overlay = document.querySelector(".overlay");
+const callBtn = document.getElementById("call");
+const massageBtn = document.getElementById("message");
+const closeBtnfeedback = document.getElementById("closeBtnfeedback");
+const feedback = document.getElementById("feedback");
+
+massageBtn.addEventListener("click", (event) => {
+  event.preventDefault();
+  feedback.classList.add("open");
+  overlay.classList.add("active");
+  menu.classList.remove("open");
+});
+closeBtnfeedback.addEventListener("click", (event) => {
+  event.preventDefault();
+  feedback.classList.toggle("open");
+  overlay.classList.remove("active");
+});
+overlay.addEventListener("click", () => {
+  feedback.classList.remove("open");
+  overlay.classList.remove("active");
+});
 
 burgerBtn.addEventListener("click", (event) => {
   event.preventDefault();
@@ -55,4 +75,28 @@ btnMore.addEventListener("click", (event) => {
   } else {
     btnMore.querySelector("p").textContent = "Показать все";
   }
+});
+
+import Swiper from "swiper";
+import { Navigation, Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+const swiper = new Swiper(".swiper", {
+  modules: [Navigation, Pagination],
+  slidesPerView: "auto",
+  observer: true,
+  observeParents: true,
+  spaceBetween: 16,
+  breakpoints: {
+    1119: {
+      enabled: false,
+    },
+  },
+
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+    type: "bullets",
+  },
 });

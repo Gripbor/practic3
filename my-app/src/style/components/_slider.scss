@@ -29,10 +29,19 @@
     border-radius: 6px;
 
     &-img {
+      width: 108px;
+      height: 32px;
+      object-fit: contain;
+      flex-shrink: 0;
     }
 
     &-btn {
     }
+  }
+}
+@media (min-width: 768px) {
+  .swiper {
+    display: none !important;
   }
 }
 
@@ -40,8 +49,38 @@
   .brand {
     display: none;
   }
-
   .btn-more {
     display: none;
+  }
+  .swiper {
+    display: block;
+    max-width: 240px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+    position: relative;
+  }
+  .swiper-slide {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    @include flex-center;
+    justify-content: space-around !important;
+    width: 240px !important;
+    height: 72px !important;
+    background-color: $white-color !important;
+    border: solid 1px #eaeaea !important;
+    border-radius: 6px !important;
+  }
+  .swiper-slide img {
+    width: 108px;
+    height: 32px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+  .swiper-pagination-bullet {
+    background-color: #333;
+  }
+  .swiper-pagination-bullet-active {
+    background-color: #e85d75;
   }
 }

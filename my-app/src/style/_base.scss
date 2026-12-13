@@ -67,6 +67,17 @@
       }
     }
   }
+  &__contact {
+    align-items: flex-end;
+    list-style-type: none;
+    font-family: "TTLakes", Arial;
+    li {
+      display: flex;
+      flex-direction: row;
+      gap: 16px;
+      height: 32px;
+    }
+  }
 }
 
 .menu__list-element__text :visited {
@@ -109,4 +120,13 @@
 .overlay.active {
   opacity: 1;
   visibility: visible;
+}
+
+.smalltext {
+  font-size: 16px;
+  font-weight: 500;
+}
+.boldtext {
+  font-size: 24px;
+  font-weight: 700;
 }

@@ -1,5 +1,5 @@
 @import "../variables", "../mixins";
-.feedback {
+.desc {
   margin: 0 2vw 0;
   &-heading {
     display: none;
@@ -26,8 +26,9 @@
     }
   }
 }
+
 @media (min-width: 1440px) {
-  .feedback {
+  .desc {
     &-heading {
       margin-left: 48px;
       display: block;
@@ -36,7 +37,7 @@
 }
 
 @media (max-width: 768px) {
-  .feedback {
+  .desc {
     &-description {
       flex-direction: column;
       &--img {

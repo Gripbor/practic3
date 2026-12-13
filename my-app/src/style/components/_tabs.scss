@@ -1,0 +1,71 @@
+@import "../variables", "../mixins";
+.feedback {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+  position: fixed;
+  background-color: $white-color;
+  width: 320px;
+  height: 100vh;
+  top: 0;
+  left: 100vw;
+  background-color: #ffffff;
+  z-index: 11;
+  box-sizing: border-box;
+  padding: 1%;
+
+  &__closeBtn {
+    width: 40px;
+    height: 40px;
+  }
+  &__title {
+    display: flex;
+    flex-direction: row;
+    font-family: "TTLakes", Arial;
+    font-size: 24px;
+    font-weight: 700;
+    align-items: center;
+    &-ractangle {
+      position: absolute;
+      left: 0;
+      width: 4px;
+      height: 40px;
+      background-color: $accent-color;
+    }
+  }
+  &__input {
+    font-family: "TTLakes", Arial;
+    color: $text-color__second;
+    height: 48px;
+    border: solid 1px #eaeaea;
+    border-radius: 16px;
+    padding-left: 16px;
+  }
+  &__text {
+    font-family: "TTLakes", Arial;
+    font-size: 14px;
+    font-weight: 500;
+    color: $text-color__second;
+    span {
+      color: #ff6594;
+    }
+  }
+  &__apply {
+  }
+}
+
+@media (min-width: $desktop-width) {
+  .feedback {
+    width: 440px;
+    left: calc(100vw + 100px);
+    &__closeBtn {
+      position: absolute;
+      left: -60px;
+    }
+  }
+}
+
+.feedback.open {
+  left: auto;
+  right: 0;
+}

@@ -9,6 +9,59 @@
     <link rel="stylesheet" href="./src/style/normilize.css" />
     <script defer type="module" src="./src/js/main.js"></script>
   </head>
+  <div class="feedback" id="feedback">
+    <button class="feedback__closeBtn btn-pink" id="closeBtnfeedback">
+      <svg
+        width="40"
+        height="40"
+        viewBox="0 0 40 40"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <rect width="40" height="40" rx="20" fill="#FF3E79" />
+        <path
+          d="M13.7935 12.2571C13.403 11.8666 12.7698 11.8666 12.3793 12.2571L12.2571 12.3793C11.8666 12.7698 11.8666 13.403 12.2571 13.7935L18.4636 20L12.2571 26.2065C11.8666 26.597 11.8666 27.2302 12.2571 27.6207L12.3793 27.7429C12.7698 28.1334 13.403 28.1334 13.7935 27.7429L20 21.5364L26.2065 27.7429C26.597 28.1334 27.2302 28.1334 27.6207 27.7429L27.7429 27.6207C28.1334 27.2302 28.1334 26.597 27.7429 26.2065L21.5364 20L27.7429 13.7935C28.1334 13.403 28.1334 12.7698 27.7429 12.3793L27.6207 12.2571C27.2302 11.8666 26.597 11.8666 26.2065 12.2571L20 18.4636L13.7935 12.2571Z"
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          fill="white"
+        />
+      </svg>
+    </button>
+    <div class="feedback__title">
+      <div class="feedback__title-ractangle"></div>
+      <p>Обратная связь</p>
+    </div>
+    <input
+      placeholder="Имя"
+      type="text"
+      class="feedback__input"
+      id="input-firstname"
+    />
+    <input
+      placeholder="Телефон"
+      type="text"
+      class="feedback__input"
+      id="input-phone"
+    />
+    <input
+      placeholder="Почта"
+      type="text"
+      class="feedback__input"
+      id="input-Email"
+    />
+    <input
+      placeholder="Сообщение"
+      type="text"
+      class="feedback__input"
+      id="input-message"
+    />
+    <p class="feedback__text">
+      Нажимая “отправить”, вы даете согласие
+      <span>на обработку персональных данных</span> и соглашаетесь с нашей
+      <span>политикой конфиденциальности</span>
+    </p>
+    <button class="feedback__apply"></button>
+  </div>
   <div class="overlay"></div>
   <aside class="menu" id="menu">
     <div class="menu__header">
@@ -89,6 +142,82 @@
         <div class="menu__list-element__rectangle"></div>
         <a href="" class="menu__list-element__text">Контакты</a>
       </li>
+    </ul>
+    <ul class="menu__contact">
+      <li>
+        <button class="btn-pink" id="call">
+          <svg
+            width="40"
+            height="40"
+            viewBox="0 0 40 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect width="40" height="40" rx="20" fill="#FF3E79" />
+            <path
+              d="M12.7602 23.25L15.3002 22.96C15.9102 22.89 16.5102 23.1 16.9402 23.53L18.7802 25.37C21.6102 23.93 23.9302 21.62 25.3702 18.78L23.5202 16.93C23.0902 16.5 22.8802 15.9 22.9502 15.29L23.2402 12.77C23.3602 11.76 24.2102 11 25.2302 11H26.9602C28.0902 11 29.0302 11.94 28.9602 13.07C28.4302 21.61 21.6002 28.43 13.0702 28.96C11.9402 29.03 11.0002 28.09 11.0002 26.96V25.23C10.9902 24.22 11.7502 23.37 12.7602 23.25Z"
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              fill="white"
+            />
+          </svg>
+        </button>
+        <button class="btn-pink" id="message">
+          <svg
+            width="40"
+            height="40"
+            viewBox="0 0 40 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect width="40" height="40" rx="20" fill="#FF3E79" />
+            <path
+              d="M28 11H12C10.9 11 10.01 11.9 10.01 13L10 31L14 26H28C29.1 26 30 25.1 30 24V13C30 11.9 29.1 11 28 11ZM21 22H15C14.45 22 14 21.55 14 21C14 20.45 14.45 20 15 20H21C21.55 20 22 20.45 22 21C22 21.55 21.55 22 21 22ZM25 17H15C14.45 17 14 16.55 14 16C14 15.45 14.45 15 15 15H25C25.55 15 26 15.45 26 16C26 16.55 25.55 17 25 17Z"
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              fill="white"
+            />
+            <mask
+              id="mask0_0_1780"
+              style="mask-type: luminance"
+              maskUnits="userSpaceOnUse"
+              x="10"
+              y="11"
+              width="20"
+              height="20"
+            >
+              <path
+                d="M28 11H12C10.9 11 10.01 11.9 10.01 13L10 31L14 26H28C29.1 26 30 25.1 30 24V13C30 11.9 29.1 11 28 11ZM21 22H15C14.45 22 14 21.55 14 21C14 20.45 14.45 20 15 20H21C21.55 20 22 20.45 22 21C22 21.55 21.55 22 21 22ZM25 17H15C14.45 17 14 16.55 14 16C14 15.45 14.45 15 15 15H25C25.55 15 26 15.45 26 16C26 16.55 25.55 17 25 17Z"
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                fill="white"
+              />
+            </mask>
+            <g mask="url(#mask0_0_1780)"></g>
+          </svg>
+        </button>
+        <button class="btn-pink">
+          <svg
+            width="40"
+            height="40"
+            viewBox="0 0 40 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect width="40" height="40" rx="20" fill="#FF3E79" />
+            <path
+              d="M20.5 19C22.9853 19 25 16.9853 25 14.5C25 12.0147 22.9853 10 20.5 10C18.0147 10 16 12.0147 16 14.5C16 16.9853 18.0147 19 20.5 19Z"
+              fill="white"
+            />
+            <path
+              d="M10.0166 26.6118C9.88693 27.3412 10.5352 28 11.339 28H28.6604C29.4902 28 30.1125 27.3412 29.9829 26.6118C29.2309 22.4 25.0561 20 19.9997 20C14.9433 20 10.7686 22.4 10.0166 26.6118Z"
+              fill="white"
+            />
+          </svg>
+        </button>
+      </li>
+      <li><p class="smalltext">mail@cps.com</p></li>
+      <li><p class="boldtext">8 800 890 8900</p></li>
     </ul>
   </aside>
   <body>
@@ -275,10 +404,10 @@
         <a href="" class="main-nav--section"><p>Адреса сервисных центров</p></a>
         <a href="" class="main-nav--section"><p>Спеиальные цены</p></a>
       </nav>
-      <article class="feedback">
-        <div class="feedback-heading"><h3>Отзывы</h3></div>
-        <div class="feedback-description">
-          <div class="feedback-description__text">
+      <article class="desc">
+        <div class="desc-heading"><h3>Отзывы</h3></div>
+        <div class="desc-description">
+          <div class="desc-description__text">
             <h3>
               Мы являемся авторизованным сервисным центром по ремонту техники
               Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с
@@ -289,11 +418,11 @@
               Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою
               очередь, советуют нас родным и близким.
             </h3>
-            <div class="feedback-description__text-morebutton">
+            <div class="desc-description__text-morebutton">
               <img
                 src="src/assets/img/icon.svg"
                 alt=""
-                class="feedback-description__text-morebutton--img"
+                class="desc-description__text-morebutton--img"
               />
               <h2>Читать дальше</h2>
             </div>
@@ -301,11 +430,11 @@
           <img
             src="src/assets/img/_MG_3223.svg"
             alt=""
-            class="feedback-description--img"
+            class="desc-description--img"
           />
         </div>
       </article>
-      <div>Ремонт техники различных брендов</div>
+      <div class="repair-title"><p>РЕМОНТ ТЕХНИКИ РАЗЛИЧНЫХ БРЕНДОВ</p></div>
       <div class="brand" id="brandlist">
         <div class="brand__card">
           <img src="" alt="" class="brand__card-img" />
@@ -620,6 +749,363 @@
         <img src="src/assets/img/icon.svg" alt="" class="btn-more-img" />
         <p>Показать все</p>
       </button>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="src/assets/img/2ab5711c54268fc8f52876fb53eb2637f3b18dd0.png"
+              alt=""
+              class="brand__card-img"
+            />
+            <div class="brand__card-btn btn-pink">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="1"
+                  y="1"
+                  width="38"
+                  height="38"
+                  rx="19"
+                  stroke-width="2"
+                  stroke="#FF3E79"
+                />
+                <path
+                  d="M21.5 20L17.7071 16.2071C17.3166 15.8166 17.3166 15.1834 17.7071 14.7929L17.7929 14.7071C18.1834 14.3166 18.8166 14.3166 19.2071 14.7071L23.7929 19.2929C24.1834 19.6834 24.1834 20.3166 23.7929 20.7071L19.2071 25.2929C18.8166 25.6834 18.1834 25.6834 17.7929 25.2929L17.7071 25.2071C17.3166 24.8166 17.3166 24.1834 17.7071 23.7929L21.5 20Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#FF3E79"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
     </mian>
   </body>
 </html>
