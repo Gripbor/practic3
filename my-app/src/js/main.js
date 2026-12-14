@@ -6,12 +6,32 @@ const callBtn = document.getElementById("call");
 const massageBtn = document.getElementById("message");
 const closeBtnfeedback = document.getElementById("closeBtnfeedback");
 const feedback = document.getElementById("feedback");
+const modalcall = document.getElementById("modalcall");
+const closeBtncall = document.getElementById("closeBtncall");
+
+callBtn.addEventListener("click", (event) => {
+  event.preventDefault();
+  modalcall.classList.add("open");
+  overlay.classList.add("active");
+  menu.classList.remove("open");
+  feedback.classList.remove("open");
+});
+closeBtncall.addEventListener("click", (event) => {
+  event.preventDefault();
+  modalcall.classList.toggle("open");
+  overlay.classList.remove("active");
+});
+overlay.addEventListener("click", () => {
+  modalcall.classList.remove("open");
+  overlay.classList.remove("active");
+});
 
 massageBtn.addEventListener("click", (event) => {
   event.preventDefault();
   feedback.classList.add("open");
   overlay.classList.add("active");
   menu.classList.remove("open");
+  modalcall.classList.remove("open");
 });
 closeBtnfeedback.addEventListener("click", (event) => {
   event.preventDefault();
